@@ -3,7 +3,8 @@
 
 typedef struct {
     int numVertices;
-    int** adjMatrix;
+    int **adjMatrix;
+    char *labels;   // untuk menyimpan A, B, C, dst
 } Graph;
 
 Graph* createGraph(int vertices);
